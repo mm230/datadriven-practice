@@ -1,0 +1,5 @@
+SELECT  
+  DISTINCT amount
+FROM cloud_costs
+ORDER BY 1 DESC
+LIMIT 3
