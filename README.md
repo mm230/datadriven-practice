@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/golden_wave_7777), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-30 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-16 |
 
 <!-- datadriven:index:end -->
